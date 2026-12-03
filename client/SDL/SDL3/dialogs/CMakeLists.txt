@@ -42,6 +42,8 @@ set(SRCS
     sdl_connection_dialog.hpp
     sdl_connection_dialog_wrapper.cpp
     sdl_connection_dialog_wrapper.hpp
+    sdl_notification_dialog.cpp
+    sdl_notification_dialog.hpp
     sdl_blend_mode_guard.cpp
     sdl_blend_mode_guard.hpp
 )

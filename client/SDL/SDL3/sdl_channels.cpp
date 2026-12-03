@@ -125,7 +125,7 @@ void sdl_OnUserNotificationEventHandler(void* context, const UserNotificationEve
 
 	/* No message box: it would block the SDL main thread, which also draws the session and
 	 * handles its input, until someone closes it, and nothing closes it when the operation
-	 * ends.  Show the message in the window title instead, the title is restored when the
+	 * ends.  Show it in a window the main loop keeps drawing instead, closed when the
 	 * notification is cancelled. */
 	std::string message;
 	if (!e->cancelPreviousNotification && e->message)
